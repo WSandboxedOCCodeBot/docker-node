@@ -1,4 +1,5 @@
 FROM alpine:3.22
+RUN apk update && apk upgrade --no-cache
 
 ENV NODE_VERSION=20.20.0
 
